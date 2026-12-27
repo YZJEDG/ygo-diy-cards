@@ -1,0 +1,17 @@
+# Build artifacts (published via GitHub Releases)
+dist/
+*.ypk
+
+# Heavy intermediate art & third-party renderer caches
+closeup_in/
+closeup_out/
+closeup_src/
+pics_raw_1x1/
+ref_art/
+tools/yugioh-card-renderer/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
